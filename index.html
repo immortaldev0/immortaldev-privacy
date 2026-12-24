@@ -1,10 +1,14 @@
 <!doctype html>
 <html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Water Sort Puzzle 3D — Privacy Policy</title>
-<style>
-  :root {
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Water Sort Puzzle 3D — Privacy Policy | Immortal Dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
       --bg: #0e0e0f;
       --surface: #151517;
       --text: #efece6;
@@ -17,7 +21,7 @@
       --serif: 'Instrument Serif', Georgia, serif;
     }
 
-  * {
+    * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -31,91 +35,343 @@
       background: var(--bg);
       color: var(--text);
       font-family: var(--sans);
-      line-height: 1.5;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       min-height: 100vh;
     }
 
-h1 {
-    font-size: clamp(2.8rem, 6.2vw, 5.2rem);
-    font-weight: 600;
-    line-height: 0.96;
-    letter-spacing: -0.04em;
-  }
+    a {
+      color: var(--text);
+      text-decoration: underline;
+      text-decoration-color: var(--line-strong);
+      text-underline-offset: 4px;
+      transition: color 0.15s ease, text-decoration-color 0.15s ease;
+    }
 
-  h2 {
-   font-size: clamp(1.8rem, 4.2vw, 3.2rem);
-   font-weight: 500;
-   line-height: 0.96;
-   letter-spacing: -0.04em;
-  }
-</style>
+    a:hover {
+      color: var(--accent);
+      text-decoration-color: var(--accent);
+    }
 
-<h1>Privacy Policy</h1>
-<p>Water Sort Puzzle 3D · Immortal Dev<br>
-Last updated: December 18, 2026</p>
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      border-left: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
 
-<p>This policy explains how information is handled when you use
-Water Sort Puzzle 3D (com.immortaldev.watersort3d).</p>
+    /* Top Bar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+      padding: 18px 28px;
+      position: sticky;
+      top: 0;
+      background: rgba(14, 14, 15, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 20;
+    }
 
-<h2>Game progress</h2>
-<p>The game stores progress, preferences and gameplay state on your device
-to support saving and resuming play. Clearing application data or
-uninstalling the game may remove these records.</p>
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
 
-<h2>Advertising</h2>
-<p>The game integrates Google AdMob. When advertising services operate,
-Google's SDK may collect and share IP addresses, approximate location
-derived from IP addresses, device and advertising identifiers, app and
-advertising interactions, crash information and performance diagnostics.
-These services use information to deliver and measure advertising,
-perform analytics, improve reliability and prevent fraud.</p>
-<p>Advertising data handling depends on SDK configuration, your device
-settings and applicable consent choices. Google describes its practices
-in its <a href="https://policies.google.com/privacy">Privacy Policy</a>
-and <a href="https://policies.google.com/technologies/partner-sites">
-information about partner applications</a>.</p>
+    .logo-dot {
+      width: 9px;
+      height: 9px;
+      background: var(--accent);
+      display: inline-block;
+    }
 
-<h2>In-app purchases</h2>
-<p>Purchases offered through Google Play are processed by Google Play.
-The game may process purchase status and transaction identifiers to
-provide purchased items and restore eligible purchases.
-Immortal Dev does not receive your full payment-card details.</p>
+    .back-link {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      text-decoration: none;
+    }
 
-<h2>Support</h2>
-<p>If you contact us by email, we receive your email address and the
-information you provide. We use this information to respond and resolve
-your request. Please do not send passwords or payment-card details.</p>
+    .back-link:hover {
+      color: var(--text);
+    }
 
-<h2>Sharing and retention</h2>
-<p>Information is handled by service providers described above for their
-stated purposes, and may be disclosed where legally required.
-Local game records remain until removed or replaced. Support
-correspondence is retained as needed to resolve requests and meet
-applicable obligations. Google controls retention of information it
-processes under its own policies.</p>
+    /* Hero */
+    .hero {
+      padding: 64px 28px 48px;
+      border-bottom: 1px solid var(--line);
+    }
 
-<h2>Your choices</h2>
-<p>You can clear local game data through Android application settings.
-Android advertising settings provide controls over advertising
-identifiers. Where consent choices are presented, you can use the
-available controls. You may contact us about access, correction or
-deletion of information we hold about you. Requests concerning data
-controlled by Google should also be directed to Google.</p>
+    .kicker {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
 
-<h2>Security</h2>
-<p>We use reasonable safeguards appropriate to the information handled.
-No storage or transmission method guarantees absolute security.</p>
+    h1 {
+      font-size: clamp(2.6rem, 5.5vw, 4.4rem);
+      font-weight: 600;
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+      margin-bottom: 20px;
+    }
 
-<h2>Children's privacy</h2>
-<p>If you believe a child has provided personal information to us,
-please contact us so we can investigate and take appropriate action.</p>
+    h1 em {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+    }
 
-<h2>Changes</h2>
-<p>Updates will be published on this page with a revised date.</p>
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
 
-<h2>Contact</h2>
-<p>Immortal Dev<br>
-<a href="mailto:alibabaa31233@gmail.com">alibabaa31233@gmail.com</a></p>
+    .meta-bar strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* Policy Grid */
+    .intro-band {
+      padding: 28px;
+      border-bottom: 1px solid var(--line);
+      background: var(--surface);
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+
+    .policy-row {
+      display: grid;
+      grid-template-columns: 70px 260px 1fr;
+      gap: 24px;
+      padding: 28px;
+      border-bottom: 1px solid var(--line);
+      align-items: start;
+    }
+
+    .row-num {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+      padding-top: 4px;
+    }
+
+    .policy-row h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .policy-body p {
+      color: #c8c4bc;
+      font-size: 0.98rem;
+      max-width: 68ch;
+    }
+
+    .policy-body p + p {
+      margin-top: 14px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: auto;
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: var(--muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    @media (max-width: 820px) {
+      .policy-row {
+        grid-template-columns: 44px 1fr;
+        gap: 10px 16px;
+      }
+      .policy-body {
+        grid-column: 2;
+      }
+    }
+
+    @media (max-width: 520px) {
+      header,
+      .hero,
+      .intro-band,
+      .policy-row,
+      footer {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+      .policy-row {
+        grid-template-columns: 1fr;
+      }
+      .policy-body {
+        grid-column: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="https://immortaldev0.github.io/" class="logo">
+        <span class="logo-dot"></span>
+        Immortal Dev
+      </a>
+      <a href="https://immortaldev0.github.io/" class="back-link">&larr; Back to Studio</a>
+    </header>
+
+    <section class="hero">
+      <div class="kicker">Legal Document &bull; Water Sort Puzzle 3D</div>
+      <h1>Privacy <em>Policy</em></h1>
+      <div class="meta-bar">
+        <div>App <strong>Water Sort Puzzle 3D</strong></div>
+        <div>Package <strong>com.immortaldev.watersort3d</strong></div>
+        <div>Last Updated <strong>December 18, 2026</strong></div>
+      </div>
+    </section>
+
+    <div class="intro-band">
+      This policy explains how information is handled when you use Water Sort Puzzle 3D (<code>com.immortaldev.watersort3d</code>) published by Immortal Dev.
+    </div>
+
+    <main>
+      <div class="policy-row">
+        <div class="row-num">01</div>
+        <h2>Game progress</h2>
+        <div class="policy-body">
+          <p>The game stores progress, preferences and gameplay state on your device to support saving and resuming play. Clearing application data or uninstalling the game may remove these records.</p>
+        </div>
+      </div>
+
+      <div class="policy-row">
+        <div class="row-num">02</div>
+        <h2>Advertising</h2>
+        <div class="policy-body">
+          <p>The game integrates Google AdMob. When advertising services operate, Google's SDK may collect and share IP addresses, approximate location derived from IP addresses, device and advertising identifiers, app and advertising interactions, crash information and performance diagnostics. These services use information to deliver and measure advertising, perform analytics, improve reliability and prevent fraud.</p>
+          <p>Advertising data handling depends on SDK configuration, your device settings and applicable consent choices. Google describes its practices in its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">information about partner applications</a>.</p>
+        </div>
+      </div>
+
+      <div class="policy-row">
+        <div class="row-num">03</div>
+        <h2>In-app purchases</h2>
+        <div class="policy-body">
+          <p>Purchases offered through Google Play are processed by Google Play. The game may process purchase status and transaction identifiers to provide purchased items and restore eligible purchases. Immortal Dev does not receive your full payment-card details.</p>
+        </div>
+      </div>
+
+      <div class="policy-row">
+        <div class="row-num">04</div>
+        <h2>Support</h2>
+        <div class="policy-body">
+          <p>If you contact us by email, we receive your email address and the information you provide. We use this information to respond and resolve your request. Please do not send passwords or payment-card details.</p>
+        </div>
+      </div>
+
+      <div class="policy-row">
+        <div class="row-num">05</div>
+        <h2>Sharing and retention</h2>
+        <div class="policy-body">
+          <p>Information is handled by service providers described above for their stated purposes, and may be disclosed where legally required. Local game records remain until removed or replaced. Support correspondence is retained as needed to resolve requests and meet applicable obligations. Google controls retention of information it processes under its own policies.</p>
+        </div>
+      </div>
+
+      <div class="policy-row">
+        <div class="row-num">06</div>
+        <h2>Your choices</h2>
+        <div class="policy-body">
+          <p>You can clear local game data through Android application settings. Android advertising settings provide controls over advertising identifiers. Where consent choices are presented, you can use the available controls. You may contact us about access, correction or deletion of information we hold about you. Requests concerning data controlled by Google should also be directed to Google.</p>
+        </div>
+      </div>
+
+      <div class="policy-row">
+        <div class="row-num">07</div>
+        <h2>Security</h2>
+        <div class="policy-body">
+          <p>We use reasonable safeguards appropriate to the information handled. No storage or transmission method guarantees absolute security.</p>
+        </div>
+      </div>
+
+      <div class="policy-row">
+        <div class="row-num">08</div>
+        <h2>Children's privacy</h2>
+        <div class="policy-body">
+          <p>If you believe a child has provided personal information to us, please contact us so we can investigate and take appropriate action.</p>
+        </div>
+      </div>
+
+      <div class="policy-row">
+        <div class="row-num">09</div>
+        <h2>Changes</h2>
+        <div class="policy-body">
+          <p>Updates will be published on this page with a revised date.</p>
+        </div>
+      </div>
+
+      <div class="policy-row">
+        <div class="row-num">10</div>
+        <h2>Contact</h2>
+        <div class="policy-body">
+          <p>Immortal Dev<br />
+          <a href="mailto:alibabaa31233@gmail.com">alibabaa31233@gmail.com</a></p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 Immortal Dev. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="https://immortaldev0.github.io/">Studio Home</a>
+        <a href="https://immortaldev0.github.io/app-ads.txt" target="_blank" rel="noopener">app-ads.txt</a>
+        <a href="mailto:alibabaa31233@gmail.com">alibabaa31233@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+</body>
 </html>
-
